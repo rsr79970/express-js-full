@@ -1,0 +1,5 @@
+2025-12-26T14:37:14.150Z | ::1 | GET | / | 304 | 4.5ms | Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-26T14:37:14.189Z | ::1 | GET | /favicon.ico | 404 | 1.3ms | Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-26T14:37:16.190Z | ::1 | GET | / | 304 | 0.9ms | Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-26T14:37:16.399Z | ::1 | GET | / | 304 | 0.8ms | Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+2025-12-26T14:37:16.600Z | ::1 | GET | / | 304 | 0.6ms | Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
